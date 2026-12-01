@@ -4,7 +4,7 @@
 
 <br>
 
-### Olá, eu sou a Gabrielly. Bem-vinda ao meu espaço no GitHub.
+### Olá, eu sou a Gabrielly. Bem-vindos ao meu espaço no GitHub.
 
 *Transformando curiosidade em conhecimento, conhecimento em projetos e projetos em soluções digitais.*
 
