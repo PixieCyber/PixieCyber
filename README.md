@@ -212,23 +212,6 @@ Se você é recrutador, desenvolvedor ou alguém que se interessou pelos meus pr
 
 ---
 
-## GitHub em números
-
-*Cartões gerados por serviços externos. Se estiverem indisponíveis, o restante do perfil continua completo.*
-
-<div align="center">
-
-<img height="170" alt="GitHub Stats de PixieCyber" src="https://github-readme-stats.vercel.app/api?username=PixieCyber&show_icons=true&hide_border=true&bg_color=0B1020&title_color=C4B5FD&text_color=FFFFFF&icon_color=8B5CF6">
-<img height="170" alt="Linguagens mais utilizadas por PixieCyber" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PixieCyber&layout=compact&hide_border=true&bg_color=0B1020&title_color=C4B5FD&text_color=FFFFFF">
-
-<br>
-
-<img alt="Sequência de contribuições de PixieCyber" src="https://streak-stats.demolab.com?user=PixieCyber&hide_border=true&background=0B1020&ring=8B5CF6&fire=C4B5FD&currStreakNum=FFFFFF&currStreakLabel=C4B5FD&sideNums=FFFFFF&sideLabels=C4B5FD&dates=9CA3AF">
-
-</div>
-
----
-
 <div align="center">
 
 *Aprendendo, construindo e evoluindo, um commit de cada vez.*
